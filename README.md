@@ -4,14 +4,10 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=%3C+convirtiendo+ideas+en+c%C3%B3digo...+%2F%3E;%3C+un+commit+a+la+vez...+%2F%3E;%3C+abierto+a+nuevas+oportunidades+%2F%3E)](https://git.io/typing-svg)
 
-<a href="mailto:martinezhernandezricardo06@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:rich.mtx1205@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/ricardo-martinez-b411a5388"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/richmtx"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=richmtx&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Abierto%20a%20oportunidades%20%2F%20Open%20to%20work-2EA043?style=for-the-badge" />
 
 </div>
 
@@ -28,7 +24,7 @@ const ricardo = {
   construyendo: ['plataformas de gestión', 'APIs REST', 'apps de escritorio y móviles'],
   aprendiendo:  'mejores prácticas de arquitectura backend',
   buscando:     'nuevas oportunidades como Full Stack / Backend',
-  contacto:     'martinezhernandezricardo06@gmail.com',
+  contacto:     'rich.mtx1205@gmail.com',
 };
 ```
 
