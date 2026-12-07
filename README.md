@@ -1,13 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=200&section=header&text=Ricardo%20Mart%C3%ADnez&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Developer.%20%7C%20M%C3%A9xico%20%F0%9F%87%B2%F0%9F%87%BD%20-%20Estados%20Unidos%20%F0%9F%87%BA%F0%9F%87%B8&descAlignY=55&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=200&section=header&text=Ricardo%20Mart%C3%ADnez&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Durango%2C%20M%C3%A9xico%20%F0%9F%87%B2%F0%9F%87%BD%20%C2%B7%20Remoto%20MX%20%2F%20US&descAlignY=55&descSize=16" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=%3C+convirtiendo+ideas+en+c%C3%B3digo...+%2F%3E;%3C+un+commit+a+la+vez...+%2F%3E;%3C+siempre+aprendiendo+algo+nuevo...+%2F%3E)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=%3C+convirtiendo+ideas+en+c%C3%B3digo...+%2F%3E;%3C+un+commit+a+la+vez...+%2F%3E;%3C+abierto+a+nuevas+oportunidades+%2F%3E)](https://git.io/typing-svg)
 
 <a href="mailto:martinezhernandezricardo06@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/ricardo-martinez-b411a5388"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/richmtx"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=richmtx&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Abierto%20a%20oportunidades%20%2F%20Open%20to%20work-2EA043?style=for-the-badge" />
 
 </div>
 
@@ -17,18 +21,20 @@
 
 ```ts
 const ricardo = {
-  rol:        'Full Stack Developer',
-  ubicacion:  ['México 🇲🇽', 'Estados Unidos 🇺🇸'],
-  trabajo:    'Centro de Innovación Tecnológica — ITD',
-  stack:      ['Angular', 'NestJS', 'TypeScript', 'MySQL'],
-  aprendiendo:'mejores prácticas de arquitectura backend',
-  contacto:   'rich.mtx1205@gmail.com',
+  rol:          'Full Stack Developer',
+  ubicacion:    'Durango, México 🇲🇽 · Remoto (MX / US)',
+  actual:       'Centro de Innovación Tecnológica — Instituto Tecnológico de Durango',
+  stack:        ['Angular', 'NestJS', 'TypeScript', 'MySQL', 'AWS'],
+  construyendo: ['plataformas de gestión', 'APIs REST', 'apps de escritorio y móviles'],
+  aprendiendo:  'mejores prácticas de arquitectura backend',
+  buscando:     'nuevas oportunidades como Full Stack / Backend',
+  contacto:     'martinezhernandezricardo06@gmail.com',
 };
 ```
 
-**ES:** Desarrollador Full Stack enfocado en construir aplicaciones web completas, desde la base de datos hasta la interfaz. Trabajo principalmente con Angular, NestJS, TypeScript y MySQL, desarrollando sitios web, plataformas de gestión de información y APIs REST, además de servicios web en la nube con AWS. Actualmente trabajo en el Centro de Innovación Tecnológica, donde participo en todo el ciclo de los proyectos: análisis, diseño de la base de datos, desarrollo y despliegue. También realizo proyectos freelance y personales, como aplicaciones de escritorio y móviles. Me interesa escribir código limpio y mantenible, y sigo aprendiendo buenas prácticas de arquitectura backend.
+**ES:** Desarrollador Full Stack enfocado en construir aplicaciones web completas, desde la base de datos hasta la interfaz. Trabajo principalmente con Angular, NestJS, TypeScript y MySQL, y despliego servicios web en la nube con AWS. Actualmente soy el desarrollador a cargo de los proyectos web en el Centro de Innovación Tecnológica del Instituto Tecnológico de Durango, donde he construido de principio a fin plataformas de gestión de información, sitios públicos con panel administrativo y APIs REST, encargándome del análisis, el diseño de la base de datos, el desarrollo y el despliegue. También desarrollo proyectos freelance y personales, incluyendo aplicaciones de escritorio y móviles. Me interesa escribir código limpio y mantenible, y sigo aprendiendo buenas prácticas de arquitectura backend. **Estoy abierto a nuevas oportunidades como Full Stack o Backend.**
 
-**EN:** Full Stack Developer focused on building complete web applications, from the database to the user interface. I work mainly with Angular, NestJS, TypeScript, and MySQL, developing websites, information management platforms, and REST APIs, as well as cloud-based web services with AWS. I currently work at the Centro de Innovación Tecnológica, where I take part in the whole project lifecycle: analysis, database design, development, and deployment. I also build freelance and personal projects, including desktop and mobile apps. I care about writing clean, maintainable code and I keep learning backend architecture best practices.
+**EN:** Full Stack Developer focused on building complete web applications, from the database to the user interface. I work mainly with Angular, NestJS, TypeScript, and MySQL, and I deploy cloud-based web services with AWS. I'm currently the developer in charge of web projects at the Centro de Innovación Tecnológica (Technology Innovation Center) of the Instituto Tecnológico de Durango, where I've built information management platforms, public websites with admin panels, and REST APIs end to end, handling analysis, database design, development, and deployment. I also build freelance and personal projects, including desktop and mobile apps. I care about writing clean, maintainable code and I keep learning backend architecture best practices. **I'm open to new opportunities as a Full Stack or Backend Developer.**
 
 <br>
 
